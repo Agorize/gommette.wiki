@@ -16,10 +16,9 @@
 - Pour créer sa pull request, 
 `git push origin leNomDeMaBranch`
 - Sur github, sur le repo [GitHub - Agorize/gommette](https://github.com/Agorize/gommette), cliquer sur « Compare & Pull request »
-[image:1EA59017-BF29-47B3-8FC0-BCCB56358BE0-2537-0000060202ECBCD0/Capture d’écran 2018-11-12 à 11.06.56.png]
+
 - Ajouter les labels correspondant 
 - Ensuite après relecture de la future PR, créer la Pull Request en cliquant sur « Create pull request »
-[image:BFA95F58-83B1-42D0-8323-FC62F999CDC0-2537-0000061DEAB95E46/Capture d’écran 2018-11-12 à 11.09.33.png]
 
 ## Faire un composant Vue Js
 - Établir les specs du composant en amont sur un fichier Readme (par exemple avec Bear)
