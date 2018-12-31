@@ -4,12 +4,12 @@
 - `cd gommette`
 - Créer le remote upstream basé sur le repo original 
 `git remote add upstream git@github.com:Agorize/agorize-uikit.git`
-- Installer les packages avec yarn, `yarn install`
-- Pour proposer un fix, ou feature ou autre, créer une branch, à partir de la branch dev du remote upstream, en suivant la convention de nommage qui suit.
-- Pour une feature ,une branch `feature/leNomDuScope` basé sur `upstream/dev`
-- Pour un fix, une branch `fix/leNomDuScope` basé sur `upstream/dev`
-- Pour un hotfix, une branch `hotfix/leNomDuScope` basé sur `upstream/hotfix` (pensé à bien se mettre à jour sur la branch hotfix par rapport à master) 
-- Pour des poc, une branch `poc/leNomDuScope` 
+- Installer les packages avec yarn, `yarn`
+- Toujours commencer une nouvelle feature, un fix ou autre par la création d’une nouvelle branche issue de la branche dev du remote upstream, en suivant la convention de nommage qui suit.
+- Pour une feature, une branch `feature/leNomDuScope` basé sur `upstream/dev`
+- Pour un fix, une branche `fix/leNomDuScope` basé sur `upstream/dev`
+- Pour un hotfix, une branch `hotfix/leNomDuScope` basé sur `upstream/hotfix` (Ne pas oublier d’être à jour sur la branch hotfix par rapport à master) 
+- Pour des POC, une branch `poc/leNomDuScope` 
 - Toujours faire les commit à partir de commitizen pour avoir une release qui se fait automatiquement
 `yarn commit` ou `git-cz`
 - 1 fonctionnalité = 1 Pull Request
@@ -27,18 +27,17 @@
 `yarn run gen component new`
 - Respecter le nom des composants Vue Styleguide [Style Guide — Vue.js](https://vuejs.org/v2/style-guide/)
 - Mettre dans le fichier de readme, les specs du composant préalablement définies
-- Rajouter son composant dans la liste des composants dans index.js pour être exporter
-- Tester son composant avec Jest et tester avec la commande 
+- Rajouter son composant dans la liste des composants dans index.js afin qu’il soit exporté
+- Rédiger les tests avec Jest et tester avec la commande 
 `yarn test`
-- Doit passer le Linter eslint avec configuration standard javascript 
+- Le composant doit être conforme avec le linter eslint qui utilise la configuration standard javascript 
 `yarn lint`
-- Nos composants doivent tous être accessible AAA, et doivent être valide avec jest-axe [GitHub - nickcolley/jest-axe: Custom Jest matcher for aXe for testing accessibility ♿️🃏](https://github.com/nickcolley/jest-axe)
-- Le mettre sur la doc styleguidist avec plusieurs exemples s’il le faut
+- Nos composants doivent tous être accessible AAA, et doivent être valides avec jest-axe [GitHub - nickcolley/jest-axe: Custom Jest matcher for aXe for testing accessibility ♿️🃏](https://github.com/nickcolley/jest-axe)
+- Créer plusieurs exemples styleguidist
 - Documenter les props pour styleguidist
 
 ## Mettre du style dans le composant
 - Le tag parent doit avoir la classe go
-- Toutes les classes doivent être 
 - Le style doit être écrit en BEM
 
 ## Merger une PR
